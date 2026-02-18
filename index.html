@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JavaScript Exercises</title>
+
+  <!-- Updated to point to your external JS file -->
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <!-- NOTE: The rest of this file is exactly your provided HTML,
+       except for the script tag above. -->
+
+  <h1>Basic JavaScript Exercises</h1>
+
+  <h2>Counter</h2>
+  <p>
+    Counter Value: <span id="counter">0</span>
+  </p>
+
+  <button onclick="tickUp()">Increase Counter</button>
+  <button onclick="tickDown()">Decrease Counter</button>
+
+  <hr />
+
+  <h2>Simple For Loop</h2>
+  <p>
+    Click the button to print out values from 0 up to and including the counter:
+  </p>
+  <button onclick="runForLoop()">Run For Loop</button>
+  <p>Result: <span id="forLoopResult"></span></p>
+
+  <hr />
+
+  <h2>Repetition with Condition</h2>
+  <p>
+    Click the button to print out odd numbers up to and including the counter:
+  </p>
+  <button onclick="showOddNumbers()">Show Odd Numbers</button>
+  <p>Result: <span id="oddNumberResult"></span></p>
+
+  <hr />
+
+  <h2>Arrays</h2>
+  <p>
+    Click the button to print an array to the console of all multiples of 5 up to
+    the counter, in reverse order:
+  </p>
+  <button onclick="addMultiplesToArray()">Array of Reverse Order Multiples of 5</button>
+
+  <hr />
+
+  <h2>Objects and Form Fields</h2>
+  <p>Fill in the form and print the resulting object to the console.</p>
+
+  <label for="carType">Car Type:</label>
+  <input id="carType" type="text" />
+
+  <br /><br />
+
+  <label for="carMPG">Car MPG:</label>
+  <input id="carMPG" type="text" />
+
+  <br /><br />
+
+  <label for="carColor">Car Color:</label>
+  <input id="carColor" type="text" />
+
+  <br /><br />
+
+  <button onclick="printCarObject()">Print Car Object</button>
+
+  <h3>Load a Car Object</h3>
+  <button onclick="loadCar(1)">Load Car 1</button>
+  <button onclick="loadCar(2)">Load Car 2</button>
+  <button onclick="loadCar(3)">Load Car 3</button>
+
+  <hr />
+
+  <h2>Changing Styles</h2>
+  <p id="styleParagraph">
+    Click the buttons below to change my text color.
+  </p>
+
+  <button onclick="changeColor(1)">Red</button>
+  <button onclick="changeColor(2)">Green</button>
+  <button onclick="changeColor(3)">Blue</button>
+
+  <hr />
+
+  <!-- These objects are referenced by loadCar(which) -->
+  <script>
+    const carObject1 = { cType: "Sedan", cMPG: "32", cColor: "Silver" };
+    const carObject2 = { cType: "SUV", cMPG: "24", cColor: "Black" };
+    const carObject3 = { cType: "Truck", cMPG: "18", cColor: "Red" };
+  </script>
+</body>
+</html>
